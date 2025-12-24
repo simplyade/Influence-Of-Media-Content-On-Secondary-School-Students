@@ -1,0 +1,18 @@
+# --- Security & Large Data ---
+# Exclude all raw data files to prevent PII leaks
+raw_data/
+participants_list.csv
+*.xlsx
+*.csv
+
+# Exclude large model files or heavy binaries
+*.zip
+*.tar.gz
+*.pdf
+
+# --- Existing Python/Streamlit ---
+__pycache__/
+venv/
+.env
+.streamlit/
+.ipynb_checkpoints/
