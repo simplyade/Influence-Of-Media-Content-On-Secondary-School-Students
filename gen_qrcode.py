@@ -1,8 +1,8 @@
 import qrcode
-
+from config import LOCAL_URL,DEPLOYED_URL
 # 1. The URL of your live Streamlit app (Replace with your actual link)
-dashboard_url = "https://your-project-demo.streamlit.app"
 
+dashboard_url = DEPLOYED_URL
 # 2. Create the QR code instance
 qr = qrcode.QRCode(
     version=1,
